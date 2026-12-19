@@ -262,7 +262,7 @@ it.each(["snapshot", "fresh", "protected-projection", "incognito"])(
         restoreTarget,
       );
       await expect(client.request("sessions.diff", { sessionKey })).rejects.toThrow(
-        "worktree was removed",
+        'Session "Synthetic workspace restore": its worktree was removed. Agents can\'t restore it. Its creator or an admin can open that session and choose Restore workspace (admins: Settings > Worktrees), or start a new session.',
       );
       if (uniqueFile) {
         checkRestoreOwner(restoreTarget);
